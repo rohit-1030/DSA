@@ -5,6 +5,7 @@ Solving Dsa LOL !)
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/rohit-1030/DSA/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rohit-1030/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/rohit-1030/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rohit-1030/DSA/tree/master/0053-maximum-subarray) |
@@ -33,6 +34,7 @@ Solving Dsa LOL !)
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/rohit-1030/DSA/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rohit-1030/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/rohit-1030/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/rohit-1030/DSA/tree/master/0075-sort-colors) |
@@ -90,4 +92,8 @@ Solving Dsa LOL !)
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rohit-1030/DSA/tree/master/0169-majority-element) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/rohit-1030/DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
