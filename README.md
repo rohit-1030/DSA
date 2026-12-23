@@ -98,4 +98,8 @@ Solving Dsa LOL !)
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/rohit-1030/DSA/tree/master/0011-container-with-most-water) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/rohit-1030/DSA/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
